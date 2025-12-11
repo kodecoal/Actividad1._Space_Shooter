@@ -1,0 +1,6320 @@
+fileFormatVersion: 2
+guid: 7921f917db1650444ac2c970b3848a64
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2635086386219055982
+    second: GradiusSheet1_0
+  - first:
+      213: 6349616207088755048
+    second: GradiusSheet1_1
+  - first:
+      213: -4297068832219135951
+    second: GradiusSheet1_2
+  - first:
+      213: -6080863739493715948
+    second: GradiusSheet1_3
+  - first:
+      213: 6884919753204263031
+    second: GradiusSheet1_4
+  - first:
+      213: 3831059342658763943
+    second: GradiusSheet1_5
+  - first:
+      213: 1521294919694470587
+    second: GradiusSheet1_6
+  - first:
+      213: 826071301229806767
+    second: GradiusSheet1_7
+  - first:
+      213: -5914849400974634137
+    second: GradiusSheet1_8
+  - first:
+      213: 6456272579916254771
+    second: GradiusSheet1_9
+  - first:
+      213: 693912967768837107
+    second: GradiusSheet1_10
+  - first:
+      213: -715195866551087469
+    second: GradiusSheet1_11
+  - first:
+      213: -6461996110282332432
+    second: GradiusSheet1_12
+  - first:
+      213: 4651329589566332580
+    second: GradiusSheet1_13
+  - first:
+      213: 8323455952600039003
+    second: GradiusSheet1_14
+  - first:
+      213: 9166406262899508534
+    second: GradiusSheet1_15
+  - first:
+      213: -1057350138353830846
+    second: GradiusSheet1_16
+  - first:
+      213: 8195417053088041754
+    second: GradiusSheet1_17
+  - first:
+      213: -4112527180659617061
+    second: GradiusSheet1_18
+  - first:
+      213: -4335580304472689927
+    second: GradiusSheet1_19
+  - first:
+      213: 250963854480181203
+    second: GradiusSheet1_20
+  - first:
+      213: 7353673626124429574
+    second: GradiusSheet1_21
+  - first:
+      213: 8307996130660738948
+    second: GradiusSheet1_22
+  - first:
+      213: 4291976655693425635
+    second: GradiusSheet1_23
+  - first:
+      213: -8107199251726195709
+    second: GradiusSheet1_24
+  - first:
+      213: -4172451570080248462
+    second: GradiusSheet1_25
+  - first:
+      213: 8698552339722940703
+    second: GradiusSheet1_26
+  - first:
+      213: -3157698053140381513
+    second: GradiusSheet1_27
+  - first:
+      213: 1401423082431053130
+    second: GradiusSheet1_28
+  - first:
+      213: -5247154000214813738
+    second: GradiusSheet1_29
+  - first:
+      213: 4842536620505721621
+    second: GradiusSheet1_30
+  - first:
+      213: -5070195605577399739
+    second: GradiusSheet1_31
+  - first:
+      213: 3369680163666950119
+    second: GradiusSheet1_32
+  - first:
+      213: -1091174449553670740
+    second: GradiusSheet1_33
+  - first:
+      213: 8546644215631168467
+    second: GradiusSheet1_34
+  - first:
+      213: 8103883646543993228
+    second: GradiusSheet1_35
+  - first:
+      213: 8601571058208020145
+    second: GradiusSheet1_36
+  - first:
+      213: -5720535049083320151
+    second: GradiusSheet1_37
+  - first:
+      213: 7823169534297314053
+    second: GradiusSheet1_38
+  - first:
+      213: 3280117365231782522
+    second: GradiusSheet1_39
+  - first:
+      213: 2112394229920719259
+    second: GradiusSheet1_40
+  - first:
+      213: -2469317440294725201
+    second: GradiusSheet1_41
+  - first:
+      213: 2313763973009590904
+    second: GradiusSheet1_42
+  - first:
+      213: -6316701999476006516
+    second: GradiusSheet1_43
+  - first:
+      213: 7508822483990798226
+    second: GradiusSheet1_44
+  - first:
+      213: -3366171580062009757
+    second: GradiusSheet1_45
+  - first:
+      213: 4419378976506005049
+    second: GradiusSheet1_46
+  - first:
+      213: 7690014715008804107
+    second: GradiusSheet1_47
+  - first:
+      213: -3888638659377552883
+    second: GradiusSheet1_48
+  - first:
+      213: -571048053818956939
+    second: GradiusSheet1_49
+  - first:
+      213: -825015700658702568
+    second: GradiusSheet1_50
+  - first:
+      213: -6250709236326370654
+    second: GradiusSheet1_51
+  - first:
+      213: -7814599836603182773
+    second: GradiusSheet1_52
+  - first:
+      213: -3232884521559703356
+    second: GradiusSheet1_53
+  - first:
+      213: -6839484524960507389
+    second: GradiusSheet1_54
+  - first:
+      213: -2800095918929110553
+    second: GradiusSheet1_55
+  - first:
+      213: -5640687399736147976
+    second: GradiusSheet1_56
+  - first:
+      213: 3809447521259754484
+    second: GradiusSheet1_57
+  - first:
+      213: 5347311798332051804
+    second: GradiusSheet1_58
+  - first:
+      213: 1229253982286108210
+    second: GradiusSheet1_59
+  - first:
+      213: -454029695611142482
+    second: GradiusSheet1_60
+  - first:
+      213: 3564173721360638167
+    second: GradiusSheet1_61
+  - first:
+      213: 9128070486957661600
+    second: GradiusSheet1_62
+  - first:
+      213: 3952408269537758239
+    second: GradiusSheet1_63
+  - first:
+      213: -6594220146809746677
+    second: GradiusSheet1_64
+  - first:
+      213: -2317310136606701366
+    second: GradiusSheet1_65
+  - first:
+      213: -7043001087946524142
+    second: GradiusSheet1_66
+  - first:
+      213: 3564315467484839693
+    second: GradiusSheet1_67
+  - first:
+      213: 4073710002418591781
+    second: GradiusSheet1_68
+  - first:
+      213: 6324396015532631941
+    second: GradiusSheet1_69
+  - first:
+      213: 3392230061519512548
+    second: GradiusSheet1_70
+  - first:
+      213: 360573561588731766
+    second: GradiusSheet1_71
+  - first:
+      213: 5742152465498257689
+    second: GradiusSheet1_72
+  - first:
+      213: -4976021135475545930
+    second: GradiusSheet1_73
+  - first:
+      213: 318060755352397225
+    second: GradiusSheet1_74
+  - first:
+      213: -4574569545991277882
+    second: GradiusSheet1_75
+  - first:
+      213: -2172904173038150143
+    second: GradiusSheet1_76
+  - first:
+      213: 7874671380999901897
+    second: GradiusSheet1_77
+  - first:
+      213: -8128096972753107900
+    second: GradiusSheet1_78
+  - first:
+      213: -666727706701175402
+    second: GradiusSheet1_79
+  - first:
+      213: -8464593359839221507
+    second: GradiusSheet1_80
+  - first:
+      213: -5371192238103144688
+    second: GradiusSheet1_81
+  - first:
+      213: -2338662253825872115
+    second: GradiusSheet1_82
+  - first:
+      213: -95944989476674888
+    second: GradiusSheet1_83
+  - first:
+      213: -7031301094300512082
+    second: GradiusSheet1_84
+  - first:
+      213: -1072641882643805351
+    second: GradiusSheet1_85
+  - first:
+      213: 1923039171439361584
+    second: GradiusSheet1_86
+  - first:
+      213: 5537531245622407734
+    second: GradiusSheet1_87
+  - first:
+      213: 6143937842687699911
+    second: GradiusSheet1_88
+  - first:
+      213: 808151867953304357
+    second: GradiusSheet1_89
+  - first:
+      213: -5025708507695968297
+    second: GradiusSheet1_90
+  - first:
+      213: -1250235038479011098
+    second: GradiusSheet1_91
+  - first:
+      213: 37008453765532719
+    second: GradiusSheet1_92
+  - first:
+      213: -4590050538912612218
+    second: GradiusSheet1_93
+  - first:
+      213: -1944378693702912108
+    second: GradiusSheet1_94
+  - first:
+      213: 7006057689776103994
+    second: GradiusSheet1_95
+  - first:
+      213: -149014243692591938
+    second: GradiusSheet1_96
+  - first:
+      213: 2846170402268127607
+    second: GradiusSheet1_97
+  - first:
+      213: 3592326817195711617
+    second: GradiusSheet1_98
+  - first:
+      213: 6642552593570915269
+    second: GradiusSheet1_99
+  - first:
+      213: 1820656369150256718
+    second: GradiusSheet1_100
+  - first:
+      213: -1348362940858877252
+    second: GradiusSheet1_101
+  - first:
+      213: 7045200832476998803
+    second: GradiusSheet1_102
+  - first:
+      213: 5788194981766807451
+    second: GradiusSheet1_103
+  - first:
+      213: -851105325851393933
+    second: GradiusSheet1_104
+  - first:
+      213: 1186389602835665235
+    second: GradiusSheet1_105
+  - first:
+      213: 6587536603079357537
+    second: GradiusSheet1_106
+  - first:
+      213: 2589006334217425848
+    second: GradiusSheet1_107
+  - first:
+      213: -1947307293679349238
+    second: GradiusSheet1_108
+  - first:
+      213: -6718377543931260208
+    second: GradiusSheet1_109
+  - first:
+      213: -63178877540404980
+    second: GradiusSheet1_110
+  - first:
+      213: 3768864250588063963
+    second: GradiusSheet1_111
+  - first:
+      213: -674796044219552468
+    second: GradiusSheet1_112
+  - first:
+      213: -250385380519812842
+    second: GradiusSheet1_113
+  - first:
+      213: 2184950269302524398
+    second: GradiusSheet1_114
+  - first:
+      213: 577739048016894335
+    second: GradiusSheet1_115
+  - first:
+      213: -3322172774053555313
+    second: GradiusSheet1_116
+  - first:
+      213: -1616820132175701807
+    second: GradiusSheet1_117
+  - first:
+      213: 9131793377658716348
+    second: GradiusSheet1_118
+  - first:
+      213: 224471903377625349
+    second: GradiusSheet1_119
+  - first:
+      213: 80281439226323317
+    second: GradiusSheet1_120
+  - first:
+      213: -3697002454919835885
+    second: GradiusSheet1_121
+  - first:
+      213: 4523943353068678912
+    second: GradiusSheet1_122
+  - first:
+      213: 2135974678238469896
+    second: GradiusSheet1_123
+  - first:
+      213: -4643229666621887778
+    second: GradiusSheet1_124
+  - first:
+      213: -7477051515119858356
+    second: GradiusSheet1_125
+  - first:
+      213: -8062675634178534360
+    second: GradiusSheet1_126
+  - first:
+      213: -9087937485610480980
+    second: GradiusSheet1_127
+  - first:
+      213: -8733371341254795483
+    second: GradiusSheet1_128
+  - first:
+      213: 1843411946504454480
+    second: GradiusSheet1_129
+  - first:
+      213: -3090810169829176417
+    second: GradiusSheet1_130
+  - first:
+      213: 8576019464558909846
+    second: GradiusSheet1_131
+  - first:
+      213: -4746940524015221192
+    second: GradiusSheet1_132
+  - first:
+      213: 3203433581761412119
+    second: GradiusSheet1_133
+  - first:
+      213: 9020171488452037267
+    second: GradiusSheet1_134
+  - first:
+      213: 1533072653333540660
+    second: GradiusSheet1_135
+  - first:
+      213: 480033443031769958
+    second: GradiusSheet1_136
+  - first:
+      213: 2422140743239404827
+    second: GradiusSheet1_137
+  - first:
+      213: -7153533236923135416
+    second: GradiusSheet1_138
+  - first:
+      213: -7412554241894296869
+    second: GradiusSheet1_139
+  - first:
+      213: -2546962810221435446
+    second: GradiusSheet1_140
+  - first:
+      213: 3005745026838549668
+    second: GradiusSheet1_141
+  - first:
+      213: 4490689542562119120
+    second: GradiusSheet1_142
+  - first:
+      213: 200030918144287886
+    second: GradiusSheet1_143
+  - first:
+      213: -2629344574052547244
+    second: GradiusSheet1_144
+  - first:
+      213: 204694367747939732
+    second: GradiusSheet1_145
+  - first:
+      213: 7859546844153460841
+    second: GradiusSheet1_146
+  - first:
+      213: -7120341003735233547
+    second: GradiusSheet1_147
+  - first:
+      213: 128481171315929676
+    second: GradiusSheet1_148
+  - first:
+      213: -7414618037128092637
+    second: GradiusSheet1_149
+  - first:
+      213: -2532918713453624894
+    second: GradiusSheet1_150
+  - first:
+      213: -4475531334721101912
+    second: GradiusSheet1_151
+  - first:
+      213: 8241237192901302906
+    second: GradiusSheet1_152
+  - first:
+      213: 5871286024272323596
+    second: GradiusSheet1_153
+  - first:
+      213: 134816966303069026
+    second: GradiusSheet1_154
+  - first:
+      213: -2249399704471096858
+    second: GradiusSheet1_155
+  - first:
+      213: 1923606072012400678
+    second: GradiusSheet1_156
+  - first:
+      213: -8231715918165176399
+    second: GradiusSheet1_157
+  - first:
+      213: -4626042671816682599
+    second: GradiusSheet1_158
+  - first:
+      213: -260040036773249735
+    second: GradiusSheet1_159
+  - first:
+      213: 6769860960908975495
+    second: GradiusSheet1_160
+  - first:
+      213: 5594870783604492722
+    second: GradiusSheet1_161
+  - first:
+      213: 6611492640652347121
+    second: GradiusSheet1_162
+  - first:
+      213: 7124609638575534222
+    second: GradiusSheet1_163
+  - first:
+      213: -2340673538160440090
+    second: GradiusSheet1_164
+  - first:
+      213: -7042654642396592995
+    second: GradiusSheet1_165
+  - first:
+      213: 8146145951921274763
+    second: GradiusSheet1_166
+  - first:
+      213: 5861884164826922011
+    second: GradiusSheet1_167
+  - first:
+      213: -8473784835905197808
+    second: GradiusSheet1_168
+  - first:
+      213: 1063427892215213908
+    second: GradiusSheet1_169
+  - first:
+      213: 6853641411520781856
+    second: GradiusSheet1_170
+  - first:
+      213: 9029247294596785502
+    second: GradiusSheet1_171
+  - first:
+      213: 5594129958547921060
+    second: GradiusSheet1_172
+  - first:
+      213: -4869910677949959369
+    second: GradiusSheet1_173
+  - first:
+      213: 5589510543851851641
+    second: GradiusSheet1_174
+  - first:
+      213: -973469957765269015
+    second: GradiusSheet1_175
+  - first:
+      213: 133743211950636994
+    second: GradiusSheet1_176
+  - first:
+      213: -5339573304393544015
+    second: GradiusSheet1_177
+  - first:
+      213: 1455374180357315788
+    second: GradiusSheet1_178
+  - first:
+      213: 7603709221390591847
+    second: GradiusSheet1_179
+  - first:
+      213: 278027648673524269
+    second: GradiusSheet1_180
+  - first:
+      213: 2337863162568381226
+    second: GradiusSheet1_181
+  - first:
+      213: 6254157848258341231
+    second: GradiusSheet1_182
+  - first:
+      213: 6294534414783452849
+    second: GradiusSheet1_183
+  - first:
+      213: -6191462927892236124
+    second: GradiusSheet1_184
+  - first:
+      213: 7022117063877980383
+    second: GradiusSheet1_185
+  - first:
+      213: 5330605939914916723
+    second: GradiusSheet1_186
+  - first:
+      213: 5333427501873665004
+    second: GradiusSheet1_187
+  - first:
+      213: 4932231982685396323
+    second: GradiusSheet1_188
+  - first:
+      213: -1154305589154997143
+    second: GradiusSheet1_189
+  - first:
+      213: 6434406897809160539
+    second: GradiusSheet1_190
+  - first:
+      213: 8474193084659657794
+    second: GradiusSheet1_191
+  - first:
+      213: -8337679762174829981
+    second: GradiusSheet1_192
+  - first:
+      213: 1825771353147539439
+    second: GradiusSheet1_193
+  - first:
+      213: 7667166124249827060
+    second: GradiusSheet1_194
+  - first:
+      213: 6251359810545480533
+    second: GradiusSheet1_195
+  - first:
+      213: -8115747298915675923
+    second: GradiusSheet1_196
+  - first:
+      213: 3663473794794608847
+    second: GradiusSheet1_197
+  - first:
+      213: -4899800794630262462
+    second: GradiusSheet1_198
+  - first:
+      213: 9103127017283368954
+    second: GradiusSheet1_199
+  - first:
+      213: 6236441492138230490
+    second: GradiusSheet1_200
+  - first:
+      213: -6213661094939462708
+    second: GradiusSheet1_201
+  - first:
+      213: 933336347617503723
+    second: GradiusSheet1_202
+  - first:
+      213: 7749957895886266102
+    second: GradiusSheet1_203
+  - first:
+      213: 2979525991910868779
+    second: GradiusSheet1_204
+  - first:
+      213: -7802419571928890397
+    second: GradiusSheet1_205
+  - first:
+      213: 8596534826258974996
+    second: GradiusSheet1_206
+  - first:
+      213: -5345933973802380363
+    second: GradiusSheet1_207
+  - first:
+      213: 6700807641834749562
+    second: GradiusSheet1_208
+  - first:
+      213: -4952581729439541237
+    second: GradiusSheet1_209
+  - first:
+      213: 3763137248480796839
+    second: GradiusSheet1_210
+  - first:
+      213: 2294465047220250991
+    second: GradiusSheet1_211
+  - first:
+      213: -1147447604761692956
+    second: GradiusSheet1_212
+  - first:
+      213: -8538206703413770086
+    second: GradiusSheet1_213
+  - first:
+      213: 1590660293348627451
+    second: GradiusSheet1_214
+  - first:
+      213: -6558267772791935280
+    second: GradiusSheet1_215
+  - first:
+      213: -4987060403756178957
+    second: GradiusSheet1_216
+  - first:
+      213: 589267578927990021
+    second: GradiusSheet1_217
+  - first:
+      213: 7442644358552048820
+    second: GradiusSheet1_218
+  - first:
+      213: -8095368133954470409
+    second: GradiusSheet1_219
+  - first:
+      213: -7498988088027726882
+    second: GradiusSheet1_220
+  - first:
+      213: 6146519403362024839
+    second: GradiusSheet1_221
+  - first:
+      213: -6457672995957759551
+    second: GradiusSheet1_222
+  - first:
+      213: -1517568839508685897
+    second: GradiusSheet1_223
+  - first:
+      213: -8075186764166472315
+    second: GradiusSheet1_224
+  - first:
+      213: 247960594832947484
+    second: GradiusSheet1_225
+  - first:
+      213: -7232986502463787185
+    second: GradiusSheet1_226
+  - first:
+      213: -7470350560057912742
+    second: GradiusSheet1_227
+  - first:
+      213: -2584617693254583579
+    second: GradiusSheet1_228
+  - first:
+      213: -9018862831581187154
+    second: GradiusSheet1_229
+  - first:
+      213: 1746823121297504311
+    second: GradiusSheet1_230
+  - first:
+      213: 7677348557836064273
+    second: GradiusSheet1_231
+  - first:
+      213: 6978767229539610785
+    second: GradiusSheet1_232
+  - first:
+      213: 689720050388428617
+    second: GradiusSheet1_233
+  - first:
+      213: -3853499294661756698
+    second: GradiusSheet1_234
+  - first:
+      213: 1463800392570920768
+    second: GradiusSheet1_235
+  - first:
+      213: 2834372333578603884
+    second: GradiusSheet1_236
+  - first:
+      213: 2589850192618428175
+    second: GradiusSheet1_237
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GradiusSheet1_0
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 934
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29402fc94ea4e6bd0800000000000000
+      internalID: -2635086386219055982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 934
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861a6937c4e5e1850800000000000000
+      internalID: 6349616207088755048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_2
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 934
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1300d28f9aebd54c0800000000000000
+      internalID: -4297068832219135951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_3
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 934
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4107cef85ae6c9ba0800000000000000
+      internalID: -6080863739493715948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_4
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 934
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7786fc4a9062c8f50800000000000000
+      internalID: 6884919753204263031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 934
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acfd90ac28aa2530800000000000000
+      internalID: 3831059342658763943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_6
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 916
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdcef65ba9bc1510800000000000000
+      internalID: 1521294919694470587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_7
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 916
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa482f4c87bc67b00800000000000000
+      internalID: 826071301229806767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_8
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 916
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76399fadecb3aeda0800000000000000
+      internalID: -5914849400974634137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_9
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 916
+        width: 26
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ec00364b9499950800000000000000
+      internalID: 6456272579916254771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_10
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 916
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb06ecea2641a900800000000000000
+      internalID: 693912967768837107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_11
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 916
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e056d062d1316f0800000000000000
+      internalID: -715195866551087469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_12
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 916
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f66aaa56c06256a0800000000000000
+      internalID: -6461996110282332432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_13
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 899
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae5d5f2e97dc8040800000000000000
+      internalID: 4651329589566332580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_14
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 899
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ef55ed61bd28370800000000000000
+      internalID: 8323455952600039003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_15
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 899
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6358a0f2eed953f70800000000000000
+      internalID: 9166406262899508534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_16
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 899
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244b538b6a98351f0800000000000000
+      internalID: -1057350138353830846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_17
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 899
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bcd7b7368fbb170800000000000000
+      internalID: 8195417053088041754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_18
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 899
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd215ab715e5de6c0800000000000000
+      internalID: -4112527180659617061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_19
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 899
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2b9b81face4d3c0800000000000000
+      internalID: -4335580304472689927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_20
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 899
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d701c5cb4a9b7300800000000000000
+      internalID: 250963854480181203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_21
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 879
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6092e47933f7d0660800000000000000
+      internalID: 7353673626124429574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_22
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 879
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4876a53967eeb4370800000000000000
+      internalID: 8307996130660738948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_23
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 879
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb20ea470a209b30800000000000000
+      internalID: 4291976655693425635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_24
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 879
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3042c8dfb317d7f80800000000000000
+      internalID: -8107199251726195709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_25
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 879
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d88d257697816c0800000000000000
+      internalID: -4172451570080248462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_26
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 879
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11345d144777b870800000000000000
+      internalID: 8698552339722940703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_27
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 858
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b000a2d95a9d24d0800000000000000
+      internalID: -3157698053140381513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_28
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 858
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4df5505edad27310800000000000000
+      internalID: 1401423082431053130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_29
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 858
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d31d67cc3d5e27b0800000000000000
+      internalID: -5247154000214813738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_30
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 858
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b60154665243340800000000000000
+      internalID: 4842536620505721621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_31
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 858
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54200d3b5fb03a9b0800000000000000
+      internalID: -5070195605577399739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_32
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 858
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e77c0a614283ce20800000000000000
+      internalID: 3369680163666950119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_33
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 840
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadfe529e9e5bd0f0800000000000000
+      internalID: -1091174449553670740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_34
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 840
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3c75ec1a7cb9670800000000000000
+      internalID: 8546644215631168467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_35
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 840
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c891a558d37c67070800000000000000
+      internalID: 8103883646543993228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_36
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 840
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b615caed4bee5770800000000000000
+      internalID: 8601571058208020145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_37
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 840
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8873a7ea39c90b0800000000000000
+      internalID: -5720535049083320151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_38
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 840
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50313751e3b719c60800000000000000
+      internalID: 7823169534297314053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_39
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 840
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a0b386d51558d20800000000000000
+      internalID: 3280117365231782522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_40
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 840
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9162043c5bb05d10800000000000000
+      internalID: 2112394229920719259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_41
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 822
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa95e8dfed83bbdd0800000000000000
+      internalID: -2469317440294725201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_42
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 822
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a455913142c1020800000000000000
+      internalID: 2313763973009590904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_43
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 822
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81ab31bff09658a0800000000000000
+      internalID: -6316701999476006516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_44
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 822
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fdcb70442b43860800000000000000
+      internalID: 7508822483990798226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_45
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 822
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366736d58c4f841d0800000000000000
+      internalID: -3366171580062009757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_46
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 822
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9364876a3c9c45d30800000000000000
+      internalID: 4419378976506005049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_47
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 822
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0560adc3ab68ba60800000000000000
+      internalID: 7690014715008804107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_48
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 822
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0223fffdb7c80ac0800000000000000
+      internalID: -3888638659377552883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_49
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 802
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573617212da3318f0800000000000000
+      internalID: -571048053818956939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_50
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 802
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8173e146794fc84f0800000000000000
+      internalID: -825015700658702568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_51
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 802
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2738631150149a0800000000000000
+      internalID: -6250709236326370654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_52
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 802
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4111752ad6fc8390800000000000000
+      internalID: -7814599836603182773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_53
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 802
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0439cf7ac7223d0800000000000000
+      internalID: -3232884521559703356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_54
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 802
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a92facf054511a0800000000000000
+      internalID: -6839484524960507389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_55
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 802
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e99537e89f0429d0800000000000000
+      internalID: -2800095918929110553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_56
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 802
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff74b112b048b1b0800000000000000
+      internalID: -5640687399736147976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_57
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 802
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f31e275650edd430800000000000000
+      internalID: 3809447521259754484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_58
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 802
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5156d2dfb7753a40800000000000000
+      internalID: 5347311798332051804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_59
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 802
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236d5e8ebff2f0110800000000000000
+      internalID: 1229253982286108210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_60
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 802
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae7e9bb566f2b9f0800000000000000
+      internalID: -454029695611142482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_61
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 782
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0ab73ad1d767130800000000000000
+      internalID: 3564173721360638167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_62
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 782
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad96dbcebb6dae70800000000000000
+      internalID: 9128070486957661600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_63
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 782
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c4d116166c9d630800000000000000
+      internalID: 3952408269537758239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_64
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 782
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b4ea2d6bf9c74a0800000000000000
+      internalID: -6594220146809746677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_65
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 782
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8452955b247dfd0800000000000000
+      internalID: -2317310136606701366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_66
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 782
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21af14073db324e90800000000000000
+      internalID: -7043001087946524142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_67
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 782
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f3dda780ef67130800000000000000
+      internalID: 3564315467484839693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_68
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 782
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528ad1ce9a9b88830800000000000000
+      internalID: 4073710002418591781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_69
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 782
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587e7b40ba4c4c750800000000000000
+      internalID: 6324396015532631941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_70
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 782
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3a545a44f931f20800000000000000
+      internalID: 3392230061519512548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_71
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 782
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fc4ed6eb3010500800000000000000
+      internalID: 360573561588731766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_72
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 782
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91938208e3930bf40800000000000000
+      internalID: 5742152465498257689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_73
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 761
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8e421342f91fab0800000000000000
+      internalID: -4976021135475545930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_74
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 761
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5a5c3629af96400800000000000000
+      internalID: 318060755352397225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_75
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 761
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2beda2c3dd380c0800000000000000
+      internalID: -4574569545991277882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_76
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 761
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ed81bca2b48d1e0800000000000000
+      internalID: -2172904173038150143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_77
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 761
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c21f6336e3784d60800000000000000
+      internalID: 7874671380999901897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_78
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 761
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4448f172ed2333f80800000000000000
+      internalID: -8128096972753107900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_79
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 761
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6956a28eeae4fb6f0800000000000000
+      internalID: -666727706701175402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_80
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 761
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df827a2cf29b78a80800000000000000
+      internalID: -8464593359839221507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_81
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 740
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017d6830e11b575b0800000000000000
+      internalID: -5371192238103144688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_82
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 740
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f281722176b8fd0800000000000000
+      internalID: -2338662253825872115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_83
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 740
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2a3485a822baef0800000000000000
+      internalID: -95944989476674888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_84
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 740
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0176d78eccb6e90800000000000000
+      internalID: -7031301094300512082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_85
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 740
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b4fcd04e53d11f0800000000000000
+      internalID: -1072641882643805351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_86
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 740
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03efdce00f100ba10800000000000000
+      internalID: 1923039171439361584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_87
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 740
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63233fb245349dc40800000000000000
+      internalID: 5537531245622407734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_88
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 740
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbea7b7ae6a34550800000000000000
+      internalID: 6143937842687699911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_89
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 709
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523dce597d1273b00800000000000000
+      internalID: 808151867953304357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_90
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 709
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df8f165db8114ab0800000000000000
+      internalID: -5025708507695968297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_91
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 678
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e236b54bd546aee0800000000000000
+      internalID: -1250235038479011098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_92
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 678
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c816c1efa738000800000000000000
+      internalID: 37008453765532719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_93
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 659
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680060f9a5ddc40c0800000000000000
+      internalID: -4590050538912612218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_94
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 659
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497fffc31ed2405e0800000000000000
+      internalID: -1944378693702912108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_95
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 659
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32aff269548a3160800000000000000
+      internalID: 7006057689776103994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_96
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 659
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4ca3ab5589eedf0800000000000000
+      internalID: -149014243692591938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_97
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 659
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7712c65b6e0af7720800000000000000
+      internalID: 2846170402268127607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_98
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 659
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c5f0015328ad130800000000000000
+      internalID: 3592326817195711617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_99
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 659
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3e4add3661f2c50800000000000000
+      internalID: 6642552593570915269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_100
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 659
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46e04d4255444910800000000000000
+      internalID: 1820656369150256718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_101
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 659
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba3ec99c07a94de0800000000000000
+      internalID: -1348362940858877252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_102
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 659
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ce31f74d495c160800000000000000
+      internalID: 7045200832476998803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_103
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 659
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fb8e23bacc35050800000000000000
+      internalID: 5788194981766807451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_104
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 659
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3704f2a27344034f0800000000000000
+      internalID: -851105325851393933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_105
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 637
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3519c3ade07e67010800000000000000
+      internalID: 1186389602835665235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_106
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 637
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164bd6363a1ab6b50800000000000000
+      internalID: 6587536603079357537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_107
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 637
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b314483b8ffde320800000000000000
+      internalID: 2589006334217425848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_108
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 637
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0217bb6556c9f4e0800000000000000
+      internalID: -1947307293679349238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_109
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 637
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d21403283783c2a0800000000000000
+      internalID: -6718377543931260208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_110
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 637
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0175e6452b8f1ff0800000000000000
+      internalID: -63178877540404980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_111
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 637
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd868fe4112bd4430800000000000000
+      internalID: 3768864250588063963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_112
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 637
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d6470b294a2a6f0800000000000000
+      internalID: -674796044219552468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_113
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 637
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6116a21b2d3768cf0800000000000000
+      internalID: -250385380519812842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_114
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 637
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9cbad81b0825e10800000000000000
+      internalID: 2184950269302524398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_115
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 637
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f795be96a9a840800800000000000000
+      internalID: 577739048016894335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_116
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 637
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f835010b67545e1d0800000000000000
+      internalID: -3322172774053555313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_117
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 584
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d897f3f7a6ef89e0800000000000000
+      internalID: -1616820132175701807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_118
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 584
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0cc95d1b5aabe70800000000000000
+      internalID: 9131793377658716348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_119
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 566
+        width: 56
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50111eeb10c7d1300800000000000000
+      internalID: 224471903377625349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_120
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 584
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571642b2b873d1100800000000000000
+      internalID: 80281439226323317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_121
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 584
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f81c4dadb91bcc0800000000000000
+      internalID: -3697002454919835885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_122
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 584
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00fe5afb28648ce30800000000000000
+      internalID: 4523943353068678912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_123
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 584
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f12a927a184ad10800000000000000
+      internalID: 2135974678238469896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_124
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 584
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda6276183fef8fb0800000000000000
+      internalID: -4643229666621887778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_125
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 566
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d0cf9134d2c3890800000000000000
+      internalID: -7477051515119858356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_126
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 566
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82457958a3f9b1090800000000000000
+      internalID: -8062675634178534360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_127
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 566
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa0b3db10921e180800000000000000
+      internalID: -9087937485610480980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_128
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 566
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f5ee85905dcc680800000000000000
+      internalID: -8733371341254795483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_129
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 566
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0510c16066d159910800000000000000
+      internalID: 1843411946504454480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_130
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 566
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9bca2fb68c3b15d0800000000000000
+      internalID: -3090810169829176417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_131
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 566
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6999edbe344240770800000000000000
+      internalID: 8576019464558909846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_132
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 515
+        width: 81
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8368a286eba7f1eb0800000000000000
+      internalID: -4746940524015221192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_133
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 515
+        width: 81
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c327ebed1e47c20800000000000000
+      internalID: 3203433581761412119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_134
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 515
+        width: 81
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a4a468d261e2d70800000000000000
+      internalID: 9020171488452037267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_135
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 515
+        width: 81
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fafc4a471964510800000000000000
+      internalID: 1533072653333540660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_136
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 515
+        width: 81
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66367348fdb69a600800000000000000
+      internalID: 480033443031769958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_137
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 515
+        width: 81
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d09c44c2c2d9120800000000000000
+      internalID: 2422140743239404827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_138
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 464
+        width: 81
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a0f3c0c6b89bc90800000000000000
+      internalID: -7153533236923135416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_139
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 464
+        width: 81
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2539db031512990800000000000000
+      internalID: -7412554241894296869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_140
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 487
+        width: 81
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5ee9881de57acd0800000000000000
+      internalID: -2546962810221435446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_141
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 487
+        width: 81
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4db124d2d86b920800000000000000
+      internalID: 3005745026838549668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_142
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 464
+        width: 81
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ddf9f4a852225e30800000000000000
+      internalID: 4490689542562119120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_143
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 464
+        width: 81
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84e51c6f07a6c200800000000000000
+      internalID: 200030918144287886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_144
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 433
+        width: 65
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4554f7f6a01b28bd0800000000000000
+      internalID: -2629344574052547244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_145
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 433
+        width: 65
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d9325617837d200800000000000000
+      internalID: 204694367747939732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_146
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 434
+        width: 65
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9683f4d8638b21d60800000000000000
+      internalID: 7859546844153460841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_147
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 434
+        width: 65
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb86b015977f2d90800000000000000
+      internalID: -7120341003735233547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_148
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 403
+        width: 65
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42bc90d1f478c100800000000000000
+      internalID: 128481171315929676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_149
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 403
+        width: 65
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324a6c7fd2cf91990800000000000000
+      internalID: -7414618037128092637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_150
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 403
+        width: 65
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c148af99d349dcd0800000000000000
+      internalID: -2532918713453624894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_151
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 403
+        width: 65
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af91d4a6f7b3e1c0800000000000000
+      internalID: -4475531334721101912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_152
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 386
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a9e902091ce5270800000000000000
+      internalID: 8241237192901302906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_153
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 386
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04a77b188ffa7150800000000000000
+      internalID: 5871286024272323596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_154
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 386
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263b03a0157fed100800000000000000
+      internalID: 134816966303069026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_155
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 386
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1b129f2e688c0e0800000000000000
+      internalID: -2249399704471096858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_156
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 386
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6286512e78502ba10800000000000000
+      internalID: 1923606072012400678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_157
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 386
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf06d56cf113cd80800000000000000
+      internalID: -8231715918165176399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_158
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 386
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993519623befccfb0800000000000000
+      internalID: -4626042671816682599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_159
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 386
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d30ccd6f6246cf0800000000000000
+      internalID: -260040036773249735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_160
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 386
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d93c9fca063fd50800000000000000
+      internalID: 6769860960908975495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_161
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 386
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b905f4b559f4ad40800000000000000
+      internalID: 5594870783604492722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_162
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 365
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f64139078db0cb50800000000000000
+      internalID: 6611492640652347121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_163
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 365
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e807e9ee7b2bfd260800000000000000
+      internalID: 7124609638575534222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_164
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 365
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec4ac681d1448fd0800000000000000
+      internalID: -2340673538160440090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_165
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 365
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9402349ae6734e90800000000000000
+      internalID: -7042654642396592995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_166
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 365
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ff0c8459cec0170800000000000000
+      internalID: 8146145951921274763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_167
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 365
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cfefe1798995150800000000000000
+      internalID: 5861884164826922011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_168
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 365
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01967c87691176a80800000000000000
+      internalID: -8473784835905197808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_169
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 365
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45feabf980e02ce00800000000000000
+      internalID: 1063427892215213908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_170
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 365
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e5a973d860d1f50800000000000000
+      internalID: 6853641411520781856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_171
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 365
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55299f43945e4d70800000000000000
+      internalID: 9029247294596785502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_172
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 345
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a89e9eee8752ad40800000000000000
+      internalID: 5594129958547921060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_173
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 345
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73339e05a0a9a6cb0800000000000000
+      internalID: -4869910677949959369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_174
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 345
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f0792a93ee19d40800000000000000
+      internalID: 5589510543851851641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_175
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 345
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9f2e72b3a8d72f0800000000000000
+      internalID: -973469957765269015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_176
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 345
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfff6f1eb62bd100800000000000000
+      internalID: 133743211950636994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_177
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 345
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bec673be5606e5b0800000000000000
+      internalID: -5339573304393544015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_178
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 345
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc197b2b17823410800000000000000
+      internalID: 1455374180357315788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_179
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 345
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767295c204dc58960800000000000000
+      internalID: 7603709221390591847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_180
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 345
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a2ce46ca0cbd300800000000000000
+      internalID: 278027648673524269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_181
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 345
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a231c5ae822c17020800000000000000
+      internalID: 2337863162568381226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_182
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 279
+        width: 84
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69e8a25d6b3bc650800000000000000
+      internalID: 6254157848258341231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_183
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 279
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b693ab43bdaa5750800000000000000
+      internalID: 6294534414783452849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_184
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 279
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8bbf65541831aa0800000000000000
+      internalID: -6191462927892236124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_185
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 279
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0f7abc342937160800000000000000
+      internalID: 7022117063877980383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_186
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 279
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373473e0cdd1af940800000000000000
+      internalID: 5330605939914916723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_187
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 279
+        width: 84
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce39a742e04240a40800000000000000
+      internalID: 5333427501873665004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_188
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 260
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d98cd2bdec27440800000000000000
+      internalID: 4932231982685396323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_189
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 260
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c1b24be251bffe0800000000000000
+      internalID: -1154305589154997143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_190
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 260
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59fc3c8bfa9b4950800000000000000
+      internalID: 6434406897809160539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_191
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 260
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ce53956b16a9570800000000000000
+      internalID: 8474193084659657794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_192
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 260
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a1b946e6c9a4c80800000000000000
+      internalID: -8337679762174829981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_193
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 260
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef71715f51765910800000000000000
+      internalID: 1825771353147539439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_194
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 260
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6c1d5b7fe376a60800000000000000
+      internalID: 7667166124249827060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_195
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 260
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55377b660aa41c650800000000000000
+      internalID: 6251359810545480533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_196
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 223
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de09b49a4d21f5f80800000000000000
+      internalID: -8115747298915675923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_197
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 223
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc85fa6a10647d230800000000000000
+      internalID: 3663473794794608847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_198
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 223
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241f2e53329600cb0800000000000000
+      internalID: -4899800794630262462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_199
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 223
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7bf62bacdc45e70800000000000000
+      internalID: 9103127017283368954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_200
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 223
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad20869be7a4c8650800000000000000
+      internalID: 6236441492138230490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_201
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 223
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3f771d724a4c9a0800000000000000
+      internalID: -6213661094939462708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_202
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 223
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9a3bf8670e3fc00800000000000000
+      internalID: 933336347617503723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_203
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 223
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fed88035a16d8b60800000000000000
+      internalID: 7749957895886266102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_204
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 223
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2704ea7a17695920800000000000000
+      internalID: 2979525991910868779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_205
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 223
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e38f920dbc38b390800000000000000
+      internalID: -7802419571928890397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_206
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 223
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419c07ac0e60d4770800000000000000
+      internalID: 8596534826258974996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_207
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 223
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b311d2ff5d6fc5b0800000000000000
+      internalID: -5345933973802380363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_208
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 205
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e78cf3c0d0efc50800000000000000
+      internalID: 6700807641834749562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_209
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 205
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b089aaf2825e44bb0800000000000000
+      internalID: -4952581729439541237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_210
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 205
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a02db8b369593430800000000000000
+      internalID: 3763137248480796839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_211
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 205
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69ec19cdc397df10800000000000000
+      internalID: 2294465047220250991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_212
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 205
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e47ecf9b727310f0800000000000000
+      internalID: -1147447604761692956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_213
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 205
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98c9289d32328980800000000000000
+      internalID: -8538206703413770086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_214
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 167
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf31d5feb19231610800000000000000
+      internalID: 1590660293348627451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_215
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 195
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de28d4353a5cf4a0800000000000000
+      internalID: -6558267772791935280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_216
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 167
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f162b04cf66acab0800000000000000
+      internalID: -4987060403756178957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_217
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 167
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50548afadbf7d2800800000000000000
+      internalID: 589267578927990021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_218
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 195
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b45f0d7c95994760800000000000000
+      internalID: 7442644358552048820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_219
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 179
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd70a1c29977af80800000000000000
+      internalID: -8095368133954470409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_220
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 167
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbb836b01e3ee790800000000000000
+      internalID: -7498988088027726882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_221
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 179
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d707ae4d2dc4550800000000000000
+      internalID: 6146519403362024839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_222
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 167
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c12e48df9cb166a0800000000000000
+      internalID: -6457672995957759551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_223
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 148
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb02ee4e2380fae0800000000000000
+      internalID: -1517568839508685897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_224
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 148
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ddbe21c6c2fef80800000000000000
+      internalID: -8075186764166472315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_225
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 148
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19ff45e8dee07300800000000000000
+      internalID: 247960594832947484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_226
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 148
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f637719154f9b90800000000000000
+      internalID: -7232986502463787185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_227
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 148
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a529b18cebbf35890800000000000000
+      internalID: -7470350560057912742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_228
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 148
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eafe51e6e7912cd0800000000000000
+      internalID: -2584617693254583579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_229
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 148
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea331a5e90096d280800000000000000
+      internalID: -9018862831581187154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_230
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 148
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738706eaf56fd3810800000000000000
+      internalID: 1746823121297504311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_231
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 148
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1161da646db6b8a60800000000000000
+      internalID: 7677348557836064273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_232
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 148
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a078d6f1df89d060800000000000000
+      internalID: 6978767229539610785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_233
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 148
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947edd54bb0629900800000000000000
+      internalID: 689720050388428617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_234
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 148
+        width: 17
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8b777eece958ac0800000000000000
+      internalID: -3853499294661756698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_235
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 148
+        width: 28
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f544593b6705410800000000000000
+      internalID: 1463800392570920768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_236
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 148
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6dc528ce96b55720800000000000000
+      internalID: 2834372333578603884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GradiusSheet1_237
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 5
+        width: 104
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f079f70570ff0f320800000000000000
+      internalID: 2589850192618428175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dfea248e028430049b9c5e3271d1c0bc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      GradiusSheet1_0: -2635086386219055982
+      GradiusSheet1_1: 6349616207088755048
+      GradiusSheet1_10: 693912967768837107
+      GradiusSheet1_100: 1820656369150256718
+      GradiusSheet1_101: -1348362940858877252
+      GradiusSheet1_102: 7045200832476998803
+      GradiusSheet1_103: 5788194981766807451
+      GradiusSheet1_104: -851105325851393933
+      GradiusSheet1_105: 1186389602835665235
+      GradiusSheet1_106: 6587536603079357537
+      GradiusSheet1_107: 2589006334217425848
+      GradiusSheet1_108: -1947307293679349238
+      GradiusSheet1_109: -6718377543931260208
+      GradiusSheet1_11: -715195866551087469
+      GradiusSheet1_110: -63178877540404980
+      GradiusSheet1_111: 3768864250588063963
+      GradiusSheet1_112: -674796044219552468
+      GradiusSheet1_113: -250385380519812842
+      GradiusSheet1_114: 2184950269302524398
+      GradiusSheet1_115: 577739048016894335
+      GradiusSheet1_116: -3322172774053555313
+      GradiusSheet1_117: -1616820132175701807
+      GradiusSheet1_118: 9131793377658716348
+      GradiusSheet1_119: 224471903377625349
+      GradiusSheet1_12: -6461996110282332432
+      GradiusSheet1_120: 80281439226323317
+      GradiusSheet1_121: -3697002454919835885
+      GradiusSheet1_122: 4523943353068678912
+      GradiusSheet1_123: 2135974678238469896
+      GradiusSheet1_124: -4643229666621887778
+      GradiusSheet1_125: -7477051515119858356
+      GradiusSheet1_126: -8062675634178534360
+      GradiusSheet1_127: -9087937485610480980
+      GradiusSheet1_128: -8733371341254795483
+      GradiusSheet1_129: 1843411946504454480
+      GradiusSheet1_13: 4651329589566332580
+      GradiusSheet1_130: -3090810169829176417
+      GradiusSheet1_131: 8576019464558909846
+      GradiusSheet1_132: -4746940524015221192
+      GradiusSheet1_133: 3203433581761412119
+      GradiusSheet1_134: 9020171488452037267
+      GradiusSheet1_135: 1533072653333540660
+      GradiusSheet1_136: 480033443031769958
+      GradiusSheet1_137: 2422140743239404827
+      GradiusSheet1_138: -7153533236923135416
+      GradiusSheet1_139: -7412554241894296869
+      GradiusSheet1_14: 8323455952600039003
+      GradiusSheet1_140: -2546962810221435446
+      GradiusSheet1_141: 3005745026838549668
+      GradiusSheet1_142: 4490689542562119120
+      GradiusSheet1_143: 200030918144287886
+      GradiusSheet1_144: -2629344574052547244
+      GradiusSheet1_145: 204694367747939732
+      GradiusSheet1_146: 7859546844153460841
+      GradiusSheet1_147: -7120341003735233547
+      GradiusSheet1_148: 128481171315929676
+      GradiusSheet1_149: -7414618037128092637
+      GradiusSheet1_15: 9166406262899508534
+      GradiusSheet1_150: -2532918713453624894
+      GradiusSheet1_151: -4475531334721101912
+      GradiusSheet1_152: 8241237192901302906
+      GradiusSheet1_153: 5871286024272323596
+      GradiusSheet1_154: 134816966303069026
+      GradiusSheet1_155: -2249399704471096858
+      GradiusSheet1_156: 1923606072012400678
+      GradiusSheet1_157: -8231715918165176399
+      GradiusSheet1_158: -4626042671816682599
+      GradiusSheet1_159: -260040036773249735
+      GradiusSheet1_16: -1057350138353830846
+      GradiusSheet1_160: 6769860960908975495
+      GradiusSheet1_161: 5594870783604492722
+      GradiusSheet1_162: 6611492640652347121
+      GradiusSheet1_163: 7124609638575534222
+      GradiusSheet1_164: -2340673538160440090
+      GradiusSheet1_165: -7042654642396592995
+      GradiusSheet1_166: 8146145951921274763
+      GradiusSheet1_167: 5861884164826922011
+      GradiusSheet1_168: -8473784835905197808
+      GradiusSheet1_169: 1063427892215213908
+      GradiusSheet1_17: 8195417053088041754
+      GradiusSheet1_170: 6853641411520781856
+      GradiusSheet1_171: 9029247294596785502
+      GradiusSheet1_172: 5594129958547921060
+      GradiusSheet1_173: -4869910677949959369
+      GradiusSheet1_174: 5589510543851851641
+      GradiusSheet1_175: -973469957765269015
+      GradiusSheet1_176: 133743211950636994
+      GradiusSheet1_177: -5339573304393544015
+      GradiusSheet1_178: 1455374180357315788
+      GradiusSheet1_179: 7603709221390591847
+      GradiusSheet1_18: -4112527180659617061
+      GradiusSheet1_180: 278027648673524269
+      GradiusSheet1_181: 2337863162568381226
+      GradiusSheet1_182: 6254157848258341231
+      GradiusSheet1_183: 6294534414783452849
+      GradiusSheet1_184: -6191462927892236124
+      GradiusSheet1_185: 7022117063877980383
+      GradiusSheet1_186: 5330605939914916723
+      GradiusSheet1_187: 5333427501873665004
+      GradiusSheet1_188: 4932231982685396323
+      GradiusSheet1_189: -1154305589154997143
+      GradiusSheet1_19: -4335580304472689927
+      GradiusSheet1_190: 6434406897809160539
+      GradiusSheet1_191: 8474193084659657794
+      GradiusSheet1_192: -8337679762174829981
+      GradiusSheet1_193: 1825771353147539439
+      GradiusSheet1_194: 7667166124249827060
+      GradiusSheet1_195: 6251359810545480533
+      GradiusSheet1_196: -8115747298915675923
+      GradiusSheet1_197: 3663473794794608847
+      GradiusSheet1_198: -4899800794630262462
+      GradiusSheet1_199: 9103127017283368954
+      GradiusSheet1_2: -4297068832219135951
+      GradiusSheet1_20: 250963854480181203
+      GradiusSheet1_200: 6236441492138230490
+      GradiusSheet1_201: -6213661094939462708
+      GradiusSheet1_202: 933336347617503723
+      GradiusSheet1_203: 7749957895886266102
+      GradiusSheet1_204: 2979525991910868779
+      GradiusSheet1_205: -7802419571928890397
+      GradiusSheet1_206: 8596534826258974996
+      GradiusSheet1_207: -5345933973802380363
+      GradiusSheet1_208: 6700807641834749562
+      GradiusSheet1_209: -4952581729439541237
+      GradiusSheet1_21: 7353673626124429574
+      GradiusSheet1_210: 3763137248480796839
+      GradiusSheet1_211: 2294465047220250991
+      GradiusSheet1_212: -1147447604761692956
+      GradiusSheet1_213: -8538206703413770086
+      GradiusSheet1_214: 1590660293348627451
+      GradiusSheet1_215: -6558267772791935280
+      GradiusSheet1_216: -4987060403756178957
+      GradiusSheet1_217: 589267578927990021
+      GradiusSheet1_218: 7442644358552048820
+      GradiusSheet1_219: -8095368133954470409
+      GradiusSheet1_22: 8307996130660738948
+      GradiusSheet1_220: -7498988088027726882
+      GradiusSheet1_221: 6146519403362024839
+      GradiusSheet1_222: -6457672995957759551
+      GradiusSheet1_223: -1517568839508685897
+      GradiusSheet1_224: -8075186764166472315
+      GradiusSheet1_225: 247960594832947484
+      GradiusSheet1_226: -7232986502463787185
+      GradiusSheet1_227: -7470350560057912742
+      GradiusSheet1_228: -2584617693254583579
+      GradiusSheet1_229: -9018862831581187154
+      GradiusSheet1_23: 4291976655693425635
+      GradiusSheet1_230: 1746823121297504311
+      GradiusSheet1_231: 7677348557836064273
+      GradiusSheet1_232: 6978767229539610785
+      GradiusSheet1_233: 689720050388428617
+      GradiusSheet1_234: -3853499294661756698
+      GradiusSheet1_235: 1463800392570920768
+      GradiusSheet1_236: 2834372333578603884
+      GradiusSheet1_237: 2589850192618428175
+      GradiusSheet1_24: -8107199251726195709
+      GradiusSheet1_25: -4172451570080248462
+      GradiusSheet1_26: 8698552339722940703
+      GradiusSheet1_27: -3157698053140381513
+      GradiusSheet1_28: 1401423082431053130
+      GradiusSheet1_29: -5247154000214813738
+      GradiusSheet1_3: -6080863739493715948
+      GradiusSheet1_30: 4842536620505721621
+      GradiusSheet1_31: -5070195605577399739
+      GradiusSheet1_32: 3369680163666950119
+      GradiusSheet1_33: -1091174449553670740
+      GradiusSheet1_34: 8546644215631168467
+      GradiusSheet1_35: 8103883646543993228
+      GradiusSheet1_36: 8601571058208020145
+      GradiusSheet1_37: -5720535049083320151
+      GradiusSheet1_38: 7823169534297314053
+      GradiusSheet1_39: 3280117365231782522
+      GradiusSheet1_4: 6884919753204263031
+      GradiusSheet1_40: 2112394229920719259
+      GradiusSheet1_41: -2469317440294725201
+      GradiusSheet1_42: 2313763973009590904
+      GradiusSheet1_43: -6316701999476006516
+      GradiusSheet1_44: 7508822483990798226
+      GradiusSheet1_45: -3366171580062009757
+      GradiusSheet1_46: 4419378976506005049
+      GradiusSheet1_47: 7690014715008804107
+      GradiusSheet1_48: -3888638659377552883
+      GradiusSheet1_49: -571048053818956939
+      GradiusSheet1_5: 3831059342658763943
+      GradiusSheet1_50: -825015700658702568
+      GradiusSheet1_51: -6250709236326370654
+      GradiusSheet1_52: -7814599836603182773
+      GradiusSheet1_53: -3232884521559703356
+      GradiusSheet1_54: -6839484524960507389
+      GradiusSheet1_55: -2800095918929110553
+      GradiusSheet1_56: -5640687399736147976
+      GradiusSheet1_57: 3809447521259754484
+      GradiusSheet1_58: 5347311798332051804
+      GradiusSheet1_59: 1229253982286108210
+      GradiusSheet1_6: 1521294919694470587
+      GradiusSheet1_60: -454029695611142482
+      GradiusSheet1_61: 3564173721360638167
+      GradiusSheet1_62: 9128070486957661600
+      GradiusSheet1_63: 3952408269537758239
+      GradiusSheet1_64: -6594220146809746677
+      GradiusSheet1_65: -2317310136606701366
+      GradiusSheet1_66: -7043001087946524142
+      GradiusSheet1_67: 3564315467484839693
+      GradiusSheet1_68: 4073710002418591781
+      GradiusSheet1_69: 6324396015532631941
+      GradiusSheet1_7: 826071301229806767
+      GradiusSheet1_70: 3392230061519512548
+      GradiusSheet1_71: 360573561588731766
+      GradiusSheet1_72: 5742152465498257689
+      GradiusSheet1_73: -4976021135475545930
+      GradiusSheet1_74: 318060755352397225
+      GradiusSheet1_75: -4574569545991277882
+      GradiusSheet1_76: -2172904173038150143
+      GradiusSheet1_77: 7874671380999901897
+      GradiusSheet1_78: -8128096972753107900
+      GradiusSheet1_79: -666727706701175402
+      GradiusSheet1_8: -5914849400974634137
+      GradiusSheet1_80: -8464593359839221507
+      GradiusSheet1_81: -5371192238103144688
+      GradiusSheet1_82: -2338662253825872115
+      GradiusSheet1_83: -95944989476674888
+      GradiusSheet1_84: -7031301094300512082
+      GradiusSheet1_85: -1072641882643805351
+      GradiusSheet1_86: 1923039171439361584
+      GradiusSheet1_87: 5537531245622407734
+      GradiusSheet1_88: 6143937842687699911
+      GradiusSheet1_89: 808151867953304357
+      GradiusSheet1_9: 6456272579916254771
+      GradiusSheet1_90: -5025708507695968297
+      GradiusSheet1_91: -1250235038479011098
+      GradiusSheet1_92: 37008453765532719
+      GradiusSheet1_93: -4590050538912612218
+      GradiusSheet1_94: -1944378693702912108
+      GradiusSheet1_95: 7006057689776103994
+      GradiusSheet1_96: -149014243692591938
+      GradiusSheet1_97: 2846170402268127607
+      GradiusSheet1_98: 3592326817195711617
+      GradiusSheet1_99: 6642552593570915269
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
